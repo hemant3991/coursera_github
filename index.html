@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="name-title">Hemant Ahire</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Project details</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#recommendations">Recommendations</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <div class="profile-image">
+                    <img src="https://picsum.photos/seed/profile123/200/200.jpg" alt="Profile Picture">
+                </div>
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>I'm a passionate full-stack developer with expertise in modern web technologies. I love creating innovative solutions and turning ideas into reality through code. With a strong foundation in both frontend and backend development, I enjoy building scalable applications that make a difference.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <i class="fab fa-html5 skill-icon"></i>
+                    <span>HTML5</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-css3-alt skill-icon"></i>
+                    <span>CSS3</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-js skill-icon"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-react skill-icon"></i>
+                    <span>React</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-node-js skill-icon"></i>
+                    <span>Node.js</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-python skill-icon"></i>
+                    <span>Python</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2>Projects</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <h3>E-Commerce Platform</h3>
+                    <p>A full-featured online shopping platform with user authentication, payment processing, and inventory management.</p>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Task Management App</h3>
+                    <p>A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.</p>
+                    <div class="project-tech">
+                        <span>Vue.js</span>
+                        <span>Firebase</span>
+                        <span>Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Weather Dashboard</h3>
+                    <p>An interactive weather dashboard with location-based forecasts, historical data visualization, and severe weather alerts.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>Chart.js</span>
+                        <span>OpenWeather API</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="recommendations" class="recommendations-section">
+            <h2>Recommendations</h2>
+            <div class="recommendations-container" id="recommendationsList">
+                <div class="recommendation-card">
+                    <div class="recommendation-header">
+                        <img src="https://picsum.photos/seed/person1/50/50.jpg" alt="Sarah Johnson">
+                        <div class="recommendation-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Senior Developer at Tech Corp</p>
+                        </div>
+                    </div>
+                    <p>"John is an exceptional developer who consistently delivers high-quality work. His problem-solving skills and attention to detail are outstanding."</p>
+                </div>
+                <div class="recommendation-card">
+                    <div class="recommendation-header">
+                        <img src="https://picsum.photos/seed/person2/50/50.jpg" alt="Mike Chen">
+                        <div class="recommendation-info">
+                            <h4>Mike Chen</h4>
+                            <p>Project Manager at Innovate Solutions</p>
+                        </div>
+                    </div>
+                    <p>"Working with John was a great experience. He's reliable, creative, and always meets deadlines. Highly recommended!"</p>
+                </div>
+                <div class="recommendation-card">
+                    <div class="recommendation-header">
+                        <img src="https://picsum.photos/seed/person3/50/50.jpg" alt="Emily Davis">
+                        <div class="recommendation-info">
+                            <h4>Emily Davis</h4>
+                            <p>UX Designer at Creative Studio</p>
+                        </div>
+                    </div>
+                    <p>"John has an excellent eye for design and user experience. He brings both technical expertise and creative solutions to every project."</p>
+                </div>
+            </div>
+            
+            <div class="add-recommendation">
+                <h3>Add a Recommendation</h3>
+                <form id="recommendationForm">
+                    <input type="text" id="recName" placeholder="Your Name" required>
+                    <input type="text" id="recTitle" placeholder="Your Title/Company" required>
+                    <textarea id="recMessage" placeholder="Your recommendation message" required></textarea>
+                    <button type="submit">Submit Recommendation</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div class="home-icon">
+        <a href="#top">
+            <i class="fas fa-home"></i>
+        </a>
+    </div>
+
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <h3>Thank You!</h3>
+            <p>Your recommendation has been successfully submitted.</p>
+            <button onclick="closePopup()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
