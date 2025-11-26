@@ -61,8 +61,6 @@ A modern, responsive portfolio website built with HTML, CSS, and JavaScript that
 3. Add new recommendations using the form at the bottom
 4. Click the home icon to return to the top
 
-**Note**: This project has been improved with additional documentation and proper GitHub repository setup.
-
 ## File Structure
 
 ```
